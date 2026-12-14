@@ -1,6 +1,8 @@
+
 flask
-joblib
+gunicorn
 numpy
 pandas
-scikit-learn
-gunicorn
+scipy
+joblib
+scikit-learn==1.6.1
